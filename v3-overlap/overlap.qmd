@@ -60,7 +60,7 @@ $$\begin{aligned}
 & u_{0j} + u_{1j} \times \text{parenting} + e_{ij}
 \end{aligned}$$ {#eq-MLM}
 
-In the equation above, all of the error terms have the usual interpretations, but notably, $u_{1j}$ quantifies the country specific differences in the degree to which parenting is associated with the child behavior outcome. 
+In the equation above, all of the error terms have the usual interpretations, but notably, $u_{1j}$ quantifies the country specific differences in the degree to which parenting is associated with the child behavior outcome across the $j$ countries. 
 
 Thus $\textcolor{red}{u_{1 \text{country 1}}}$ would provide information about the country specific association of parenting and child behavior in [country 1]{fg="#ff0000"}, while $\textcolor{blue}{u_{1 \text{country 2}}}$ would provide information about the country specific association of parenting and child behavior in [country 2]{fg="#0000ff"}.
 
