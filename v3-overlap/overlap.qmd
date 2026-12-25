@@ -51,6 +51,10 @@ Contains questions about parental discipline (both positive and negative) and ch
 * Parents engage in parenting behaviors with consequent [diversity]{fg="#000000" bg="#ffff00"}, though with some [surprising similarities]{fg="#000000" bg="#ffff00"}.
 * The associations of parenting with child outcomes are [surprisingly consistent]{fg="#000000" bg="#ffff00"}.
 
+# A Consideration of Similarity
+
+@Hanel2019 provide an important discussion of assessing similarity across *univariate distributions* for different groups. However, they do not provide guidance on assessing similarities of *associations* (e.g. $\text{parenting} \rightarrow \text{child outcomes}$) across social units such as countries. In order to develop these ideas, we need think in more detail about multilevel models of these relationships, as detailed below. 
+
 # Equations and Calculations
 
 Consider the following multilevel model:
@@ -68,7 +72,7 @@ There are a number of both Bayesian and frequentist methods to obtain estimates 
 
 # Overlap
 
-After obtaining estimates of these country specific effects, one could estimate the amount of overlap, or similarity, in these country specific random effects (e.g. $\textcolor{red}{u_{1 \text{country 1}}}$, $\textcolor{blue}{u_{1 \text{country 2}}}$) using the R library `overlapping` [@Pastore2018; @Pastore2019], which employs @eq-overlap [@Pastore2018; @Pastore2019]:
+After obtaining estimates of these country specific effects, one could estimate the amount of *overlap*, or *similarity*, in these country specific random effects (e.g. $\textcolor{red}{u_{1 \text{country 1}}}$, $\textcolor{blue}{u_{1 \text{country 2}}}$) using the R library `overlapping` [@Pastore2018; @Pastore2019], which employs @eq-overlap [@Pastore2018; @Pastore2019]:
 
 $$\textcolor{purple}{\eta_{\text{overlap}}} = \int min[\textcolor{red}{f(x_1)}, \textcolor{blue}{g(x_2)}] dx$$ {#eq-overlap}
 
